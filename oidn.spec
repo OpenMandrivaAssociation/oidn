@@ -10,7 +10,7 @@
 
 Name:		oidn
 Version:	2.5.0
-Release:	1
+Release:	2
 Summary:	Intel Open Image Denoise library
 License:	Apache-2.0
 Group:		Development/C and C++
