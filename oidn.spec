@@ -9,8 +9,8 @@
 %bcond oiio_apps 1
 
 Name:		oidn
-Version:	2.5.0
-Release:	2
+Version:	2.5.1
+Release:	1
 Summary:	Intel Open Image Denoise library
 License:	Apache-2.0
 Group:		Development/C and C++
